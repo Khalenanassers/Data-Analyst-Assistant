@@ -1,0 +1,6 @@
+{
+  "name": "Data Analyst Assistant",
+  "description": "An LLM-powered tool for comprehensive Exploratory Data Analysis (EDA) and automated Machine Learning model evaluation. Upload a CSV to generate statistical summaries, interactive visualizations, and receive AI-driven insights and model recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
